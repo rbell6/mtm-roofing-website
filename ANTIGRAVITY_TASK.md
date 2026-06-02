@@ -1,4 +1,4 @@
-You are building a GitHub Pages-ready static website for a Prospector lead. This is a sales preview that should look beautiful, custom, and impressive enough to help sell the redesign. It must not look like a generic local-business template, a wireframe, or a default starter page.
+You are building a polished marketing website preview for a Prospector lead. It should look beautiful, custom, and impressive enough to help sell the redesign. It must not look like a generic local-business template, a wireframe, a documentation site, or a default starter page.
 
 Business: MTM Roofing
 Category: Roofing Contractor
@@ -32,7 +32,7 @@ Quality bar:
 - Include at least one distinctive business-specific section such as a project/gallery strip, process timeline, service-area proof, trust badges, FAQ, guarantee, or estimate-focused conversion band.
 - Make the site feel tailored to MTM Roofing; use real details from the brief throughout.
 - You must create or materially update index.html and styles.css. Updating only Markdown files does not count as completing the implementation.
-- The site must work from a GitHub Pages project URL, use relative asset paths, and avoid backend dependencies.
+- Do not add server-side code or backend dependencies. Keep the output as browser-runnable files without letting deployment constraints influence the design.
 - DESIGN_RATIONALE.md should explain what improved from the current website, list reused asset URLs, and include 3-5 sales talking points for outreach.
 
 # Design Plan: MTM Roofing
@@ -86,10 +86,9 @@ This must look like a custom, impressive sales preview, not a wireframe, default
 - If the existing site has useful services, navigation labels, or CTAs, preserve the intent while improving hierarchy.
 - If the site has weak or missing design signals, choose a premium direction appropriate for the category.
 
-## Execution Notes
-- Build a static GitHub Pages-ready site.
+## Implementation Notes
+- Focus entirely on the customer-facing website experience. Deployment platform details should not influence the visual direction.
 - Existing assets may be reused in this sales preview. Track reused asset URLs in DESIGN_RATIONALE.md so they can be reviewed before final ownership transfer.
 - Avoid copying long passages verbatim; rewrite copy into a sharper sales-focused voice.
-- Use relative asset paths so the site works under a GitHub Pages project URL.
 - Include DESIGN_RATIONALE.md explaining what was improved from the current site and what sales talking points to use with the lead.
 
