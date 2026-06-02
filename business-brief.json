@@ -1,0 +1,94 @@
+{
+  "lead": {
+    "name": "MTM Roofing",
+    "category": "Roofing Contractor",
+    "address": "525 S 850 E suite 5, Lehi, UT 84043, USA",
+    "phone": "(435) 422-4167",
+    "rating": 4.4,
+    "review_count": 82,
+    "website": null,
+    "google_maps_uri": "https://maps.google.com/?cid=2134450218642381612&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "hours": {
+      "openNow": false,
+      "periods": [
+        {
+          "open": {
+            "day": 1,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 17,
+            "minute": 0
+          }
+        }
+      ],
+      "nextOpenTime": "2026-06-02T15:00:00Z",
+      "weekdayDescriptions": [
+        "Monday: 9:00 AM – 5:00 PM",
+        "Tuesday: 9:00 AM – 5:00 PM",
+        "Wednesday: 9:00 AM – 5:00 PM",
+        "Thursday: 9:00 AM – 5:00 PM",
+        "Friday: 9:00 AM – 5:00 PM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ]
+    },
+    "notes": ""
+  },
+  "websiteContext": {
+    "source": "google_places",
+    "pages": [],
+    "summary": "No existing website was listed for this business."
+  },
+  "generatedAt": "2026-06-02T08:03:13.854Z"
+}
